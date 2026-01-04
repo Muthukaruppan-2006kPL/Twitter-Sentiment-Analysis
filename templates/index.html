@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Twitter Sentiment Analysis</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Twitter Sentiment Analysis</h1>
+
+        <form method="POST">
+            <textarea name="tweet" placeholder="Enter tweet here..." required>{% if tweet %}{{ tweet }}{% endif %}</textarea>
+            <br>
+            <button type="submit">Analyze Sentiment</button>
+        </form>
+
+        {% if sentiment %}
+    <h3>Tweet:</h3>
+    <p>{{ tweet }}</p>
+
+    <h3>Sentiment Result:</h3>
+    <p class="result">{{ sentiment }}</p>
+{% endif %}
+
+    </div>
+
+</body>
+</html>
